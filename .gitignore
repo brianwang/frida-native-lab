@@ -1,0 +1,14 @@
+# Build output
+target/build/
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local trial state (the target normally uses /tmp)
+*.state
+
+# Frida auto-generated handlers
+__handlers__/
